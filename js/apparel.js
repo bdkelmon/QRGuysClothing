@@ -754,7 +754,7 @@
                         <a href="#apparel-help" class="dropdown-item">My Account</a>
                         
                         <a href="/" class="dropdown-item">
-                            Try <span style="color: var(--accent-2);">T</span>heme<span style="color: var(--accent);">QR</span> Studio
+                            Return to QR Guys storefront
                         </a>
                         
                         <a href="#" class="dropdown-item" id="associateApparelBtn" onclick="showActivationModal()">

@@ -19,31 +19,22 @@
     />
     <style>
       :root {
-        --bg: #0f1220;
-        --panel: #171a2b;
-        --muted: #e8ebff;
-        --text: #e8ebff;
-        --accent: #6c7dff;
-        --accent-2: #2de6c5;
+        --bg: #000000;
+        --panel: #111111;
+        --muted: #b9b9b9;
+        --text: #f6f6f2;
+        --accent: #00d0d4;
+        --accent-2: #00d0d4;
         --danger: #ff6b6b;
         --radius: 14px;
         --radius-sm: 10px; /* <-- ADDED */
-        --sans: sans-serif, Inter, system-ui, -apple-system, Segoe UI, Roboto;
+        --sans: Arial, Helvetica, sans-serif;
         --header-h: 56px; /* <-- ADDED */
       }
       body {
         margin: 0;
-        background-color: #0b0f23;
-        background-image: radial-gradient(
-            at 0% 0%,
-            var(--accent) 0%,
-            transparent 50%
-          ),
-          radial-gradient(at 90% 20%, var(--accent-2) 0%, transparent 50%),
-          radial-gradient(at 20% 90%, #d2b464 0%, transparent 50%),
-          radial-gradient(at 100% 100%, #fa8072 0%, transparent 50%);
-        background-attachment: fixed;
-        color: var(--bg);
+        background: #000;
+        color: var(--text);
         font-family: var(--sans);
         display: flex;
         flex-direction: column;
@@ -55,8 +46,8 @@
         justify-content: space-between;
         padding: 0 20px; /* <-- MODIFIED for height */
         height: var(--header-h); /* <-- ADDED */
-        border-bottom: 1px solid #232741;
-        background: linear-gradient(180deg, #151a2a, #12162a);
+        border-bottom: 1px solid #242424;
+        background: #000;
       }
       #headerLogo {
         vertical-align: baseline;
@@ -90,9 +81,9 @@
 
       .pill {
         padding: 6px 8px;
-        border: 1px solid #262a45;
+        border: 1px solid #333333;
         border-radius: 999px;
-        background: #121632;
+        background: #161616;
       }
       .small {
         font-size: 12px;
@@ -126,7 +117,7 @@
         top: calc(100% + 5px); /* Position below the picture with 5px space */
         right: 0;
         background-color: var(--panel); /* Use panel color */
-        border: 1px solid #232741;
+        border: 1px solid #242424;
         border-radius: var(--radius-sm); /* Use small radius */
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
         min-width: 240px; /* Set a min-width */
@@ -175,7 +166,7 @@
       }
       .dropdown-divider {
         border: none;
-        border-top: 1px solid #232741;
+        border-top: 1px solid #242424;
         margin: 8px 0;
       }
 
@@ -188,7 +179,7 @@
       .qr-list-column h2 {
         margin-top: 0;
         font-size: 1.1rem;
-        border-bottom: 1px solid #232741;
+        border-bottom: 1px solid #242424;
         padding-bottom: 10px;
         margin-bottom: 10px;
       }
@@ -244,8 +235,8 @@
       input[type="text"],
       input[type="file"] {
         padding: 10px 12px;
-        border: 1px solid #2a2e4d;
-        background: #0b0f2369;
+        border: 1px solid #333333;
+        background: #0a0a0a;
         color: var(--text);
         border-radius: 10px;
         font-size: 14px;
@@ -257,9 +248,9 @@
       }
       .btn {
         appearance: none;
-        border: 1px solid #2b2f4e;
-        background: #171b34;
-        color: #e8ebff;
+        border: 1px solid #333333;
+        background: #161616;
+        color: #f6f6f2;
         border-radius: 10px;
         padding: 10px 14px;
         cursor: pointer;
@@ -300,7 +291,7 @@
         padding: 8px 12px;
         font-size: 0.8rem;
         background-color: var(--panel);
-        border: 1px solid #2a2e4d;
+        border: 1px solid #333333;
         color: var(--muted);
         border-radius: 8px;
       }
@@ -315,12 +306,12 @@
       .input-type-selector button.active {
         border-color: var(--accent-2);
         color: var(--accent-2);
-        box-shadow: 0 0 8px rgba(45, 230, 197, 0.3);
+        box-shadow: 0 0 8px rgba(0, 208, 212, 0.3);
       }
       footer {
         padding: 3rem 1rem;
-        border-top: 1px solid #232741;
-        background: #0c1026; /* Dark background from studio.html footer */
+        border-top: 1px solid #242424;
+        background: #000000; /* Dark background from studio.html footer */
         color: white;
         font-family: sans-serif;
         border-radius: 12px;
@@ -342,7 +333,7 @@
       footer p,
       footer ul,
       footer li {
-        color: #d8dae8; /* Muted color */
+        color: #b9b9b9; /* Muted color */
         font-size: 0.85rem;
         line-height: 1.5;
         text-align: left;
@@ -374,7 +365,7 @@
         margin: 12px;
       }
       .footer-divider {
-        border-top: 1px solid #2b2f4e;
+        border-top: 1px solid #333333;
         margin-top: 2rem;
         padding-top: 1rem;
         text-align: center;
@@ -404,8 +395,8 @@
         flex-direction: column;
         align-items: center;
         gap: 10px;
-        background: rgba(18, 22, 43, 0.6);
-        border: 1px solid #232741;
+        background: #111111;
+        border: 1px solid #242424;
         border-radius: var(--radius);
         padding: 20px;
       }
@@ -413,8 +404,8 @@
         width: 100%;
         max-width: 560px;
         margin-top: 14px;
-        border: 1px solid #2a2e4d;
-        background: #0b0f2369;
+        border: 1px solid #333333;
+        background: #0a0a0a;
         border-radius: var(--radius-sm);
         padding: 12px;
       }
@@ -461,7 +452,7 @@
         opacity: 0.9;
       }
       .content-history-item {
-        border: 1px solid #2a2e4d;
+        border: 1px solid #333333;
         border-radius: 8px;
         background: rgba(255, 255, 255, 0.03);
         padding: 10px;
@@ -486,7 +477,7 @@
         height: 56px;
         border-radius: 8px;
         overflow: hidden;
-        border: 1px solid #2a2e4d;
+        border: 1px solid #333333;
         background: rgba(255, 255, 255, 0.04);
       }
       .content-history-thumb {
@@ -499,7 +490,7 @@
         position: absolute;
         right: 4px;
         bottom: 4px;
-        background: rgba(11, 15, 35, 0.8);
+        background: rgba(0, 0, 0, 0.8);
         border: 1px solid rgba(255, 255, 255, 0.24);
         border-radius: 999px;
         color: var(--text);
@@ -512,7 +503,7 @@
       }
       .content-history-item.active {
         border-color: var(--accent);
-        box-shadow: 0 0 0 1px rgba(108, 125, 255, 0.4);
+        box-shadow: 0 0 0 1px rgba(0, 208, 212, 0.4);
       }
       .content-history-item-header {
         display: flex;
@@ -529,7 +520,7 @@
       .content-history-chip {
         display: inline-flex;
         align-items: center;
-        border: 1px solid #3b436b;
+        border: 1px solid #333333;
         border-radius: 999px;
         padding: 2px 8px;
         font-size: 0.75rem;
@@ -562,8 +553,8 @@
       select#qrSelect {
         /* Style the new dropdown */
         padding: 10px 12px;
-        border: 1px solid #2a2e4d;
-        background: #0b0f2369;
+        border: 1px solid #333333;
+        background: #0a0a0a;
         color: var(--text);
         border-radius: 10px;
         font-size: 25px;
@@ -599,7 +590,7 @@
         width: 100%; /* Must match the width of the main input/upload area */
         height: 30px; /* Adjust height as needed */
         overflow: hidden; /* CRITICAL: Hides the image when it moves out of bounds */
-        background-color: #e8ebff; /* A light background color */
+        background-color: #f6f6f2; /* A light background color */
         border-radius: 4px;
       }
 
@@ -640,7 +631,7 @@
         top: 50%;
         left: 50%;
         transform: translate(-50%, -50%);
-        background: #0c0c1b;
+        background: #111111;
         color: #fff;
         border-radius: 10px;
         padding: 30px;
@@ -651,7 +642,7 @@
       }
 
       .custom-modal .form-control {
-        background: #1c1c2e;
+        background: #161616;
         color: #fff;
         border: 1px solid #444;
         border-radius: 6px;
@@ -667,7 +658,7 @@
       }
 
       .custom-modal .btn-primary {
-        background-color: #1f75fe;
+        background-color: #00d0d4;
         border: none;
       }
 
@@ -676,24 +667,68 @@
         border: none;
         color: #fff;
       }
-    </style>
+
+      /* Match the storefront; content-preview colors remain customer controlled. */
+      :root { color-scheme: dark; --header-h: 84px; }
+      *, *::before, *::after { box-sizing: border-box; }
+      header { min-height: var(--header-h); height: auto; padding: 24px 5vw; gap: 20px; flex-wrap: wrap; }
+      .logo { text-decoration: none; color: var(--text); }
+      #headerLogo { font-size: 16px; font-weight: 900; letter-spacing: 2px; }
+      #headerLogo span { color: var(--accent); vertical-align: baseline; }
+      .brand-tagline { margin-top: 7px; font-size: 10px; color: #aaa; letter-spacing: 2px; }
+      #setup-status { background: #101b1c; color: var(--text); padding: 14px 5vw; text-align: center; border-bottom: 1px solid #24484a; font-size: 13px; line-height: 1.5; }
+      .studio-intro { width: 100%; max-width: 680px; margin: 40px auto 0; padding: 0 20px; }
+      .eyebrow { color: var(--accent); font-size: 12px; letter-spacing: 3px; text-transform: uppercase; }
+      h1 { font-family: Impact, 'Arial Narrow', Arial, sans-serif; font-size: clamp(42px, 7vw, 64px); line-height: 1; letter-spacing: -1px; text-transform: uppercase; margin: 16px 0; }
+      h1 span { color: var(--accent); }
+      .studio-intro p { color: var(--muted); line-height: 1.6; margin: 0 0 12px; }
+      .studio-intro .pilot-note { font-size: 12px; border-top: 1px solid #242424; padding-top: 14px; }
+      .container { padding: 16px 20px 48px; }
+      .main-content-column { max-width: 640px; min-width: 0; }
+      .selection-section { padding: 28px 24px; }
+      .content-history-panel { max-width: 100%; }
+      .qr-display { color: #222; max-width: 100%; }
+      .qr-display-section { max-width: 100%; }
+      select#qrSelect { font-size: 18px; }
+      input, select, button { font-family: inherit; }
+      input::placeholder { color: #999; }
+      input[type='checkbox'] { accent-color: var(--accent); }
+      .btn.primary, .custom-modal .btn-primary { background: var(--accent); border-color: var(--accent); color: #000; }
+      .btn:not(:disabled):hover { border-color: var(--accent); }
+      .btn.primary:not(:disabled):hover, .custom-modal .btn-primary:not(:disabled):hover { background: #5ce3e6; }
+      .input-type-selector button.active { background: #102426; box-shadow: none; }
+      .dropdown-item:hover { color: #000; }
+      :is(a, button, input, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+      .custom-modal { width: calc(100% - 32px); border: 1px solid #333; }
+      .custom-modal .modal-title { font-size: 20px; margin: 0 0 14px; }
+      footer { border-radius: 0; padding: 28px 5vw; }
+      footer h3 { text-transform: uppercase; letter-spacing: 2px; font-size: 14px; }
+      footer h3 span { color: var(--accent); }
+      footer p { max-width: 680px; }
+      footer a { color: var(--accent); font-size: 13px; }
+      @media (max-width: 480px) {
+        header { padding: 20px; gap: 14px; }
+        #headerLogo { font-size: 13px; letter-spacing: 1.5px; }
+        .selection-section { padding: 20px 14px; }
+        .container { padding-left: 12px; padding-right: 12px; }
+        .content-history-item-header { flex-wrap: wrap; }
+        .custom-modal { padding: 22px; }
+      }
+</style>
   </head>
   <body>
-    <section id="setup-status" role="status" style="background:#fff3cd;color:#402f00;padding:18px;text-align:center">Preparing your apparel studio…</section>
+    <section id="setup-status" role="status">Preparing your apparel studio…</section>
     <header>
-      <div class="logo">
-        <img
-          src="/brand.png"
-          alt="QR Guys Clothing Co."
-          width="20"
-          height="20"
-        />
-        <span id="headerLogo" style="color:white">QR Guys Clothing Co. · Apparel Studio</span>
-      </div>
+      <a class="logo" href="/" aria-label="QR Guys Clothing Co. homepage"><div><div id="headerLogo"><span>QR</span> GUYS CLOTHING CO.</div><div class="brand-tagline">WEAR YOUR STORY</div></div></a>
       <div id="authNav" class="auth-fixed"></div>
     </header>
 
-    <p style="margin:12px 20px;background:#fff;padding:12px;border-radius:8px">Pilot: text and website links are supported when account services are configured. Image uploads and video hosting are not enabled yet.</p>
+    <section class="studio-intro" aria-labelledby="studio-title">
+      <div class="eyebrow">Same shirt. Different story.</div>
+      <h1 id="studio-title">Your apparel.<br><span>Your story.</span></h1>
+      <p>Choose your QR code and update what people see when they scan.</p>
+      <p class="pilot-note">Pilot: text and website links are supported when account services are configured. Image uploads and video hosting are not enabled yet.</p>
+    </section>
     <div class="container">
       <div class="main-content-column">
         <div class="selection-section">
@@ -740,7 +775,7 @@
                   class="input"
                   style="
                     height: 44px;
-                    background: #1a1d2e;
+                    background: #161616;
                     border: 1px solid rgba(255, 255, 255, 0.1);
                     color: white;
                     border-radius: var(--radius-sm);
@@ -763,7 +798,7 @@
                   style="
                     display: flex;
                     align-items: center;
-                    background: #1a1d2e;
+                    background: #161616;
                     border: 1px solid rgba(255, 255, 255, 0.1);
                     border-radius: var(--radius-sm);
                     padding: 5px 10px;
@@ -797,7 +832,7 @@
                   style="
                     display: flex;
                     align-items: center;
-                    background: #1a1d2e;
+                    background: #161616;
                     border: 1px solid rgba(255, 255, 255, 0.1);
                     border-radius: var(--radius-sm);
                     padding: 5px 10px;
@@ -827,7 +862,7 @@
                   class="input"
                   style="
                     height: 44px;
-                    background: #1a1d2e;
+                    background: #161616;
                     border: 1px solid rgba(255, 255, 255, 0.1);
                     color: white;
                     border-radius: var(--radius-sm);
@@ -910,7 +945,7 @@
             <span
               id="videoUploadStatus"
               class="small muted"
-              style="margin-top: 5px; color: #e8ebff; text-align: center"
+              style="margin-top: 5px; color: var(--text); text-align: center"
             ></span>
 
             <button
@@ -1028,7 +1063,7 @@
         </button>
       </div>
     </div>
-    <footer><h3>QR Guys Clothing Co.</h3><p>Operated by MWM Visionary Solutions.</p><a href="/">Return to storefront</a><p id="apparel-help">Select your apparel QR code to manage its content. To activate a new item, use the activation code supplied with your purchase. Customer account management and video hosting are not available in this pilot.</p></footer>
+    <footer><h3><span>QR</span> Guys Clothing Co.</h3><p>Operated by MWM Visionary Solutions.</p><a href="/">Return to storefront</a><p id="apparel-help">Select your apparel QR code to manage its content. To activate a new item, use the activation code supplied with your purchase. Customer account management and video hosting are not available in this pilot.</p></footer>
     <script src="/js/apparel-bootstrap.js" defer></script>
 
   </body>
